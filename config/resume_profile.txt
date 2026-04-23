@@ -1,0 +1,13 @@
+Replace this file with a short plain-text profile for the candidate.
+
+Suggested format:
+
+- Candidate name
+- Current or recent roles
+- Years of PM or TPM experience
+- Domains: platform, infrastructure, APIs, ecommerce, AI, consumer, etc.
+- Strong keywords
+- A few measurable wins
+
+Example keywords for TPM:
+technical product manager, platform, infrastructure, api, developer tools, cloud, data platform, integrations, security, reliability, observability, machine learning

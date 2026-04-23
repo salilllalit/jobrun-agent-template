@@ -1,0 +1,166 @@
+{
+  "resume_pdf_path": "C:\\path\\to\\resume.pdf",
+  "resume_text_fallback_path": "config/resume_profile.txt",
+  "timezone": "America/Los_Angeles",
+  "google": {
+    "client_secret_path": "config/google_client_secret.json",
+    "token_path": "data/google_token.json",
+    "state_path": "data/state.json",
+    "spreadsheet_title": "Jobrun",
+    "notification_email": "you@example.com"
+  },
+  "output": {
+    "max_jobs": 50,
+    "top_jobs_in_email": 10,
+    "daily_unique_company_tab_enabled": true,
+    "daily_unique_company_count": 10,
+    "daily_unique_company_lookback_days": 2
+  },
+  "search": {
+    "freshness_hours": 24,
+    "allow_uncertain_freshness": false,
+    "backfill_enabled": true,
+    "backfill_freshness_hours": 2160,
+    "backfill_allow_uncertain_freshness": false,
+    "keywords": [
+      "Technical Product Manager",
+      "Senior Technical Product Manager",
+      "Principal Technical Product Manager",
+      "Platform Product Manager",
+      "Infrastructure Product Manager",
+      "API Product Manager",
+      "Developer Platform Product Manager",
+      "Data Platform Product Manager",
+      "Product Manager",
+      "Senior Product Manager"
+    ],
+    "locations": [
+      "United States",
+      "Remote",
+      "Washington, United States",
+      "California, United States"
+    ],
+    "include_locations": [
+      "remote",
+      "united states",
+      "usa",
+      "u.s.",
+      "washington",
+      "seattle",
+      "bellevue",
+      "california",
+      "san francisco",
+      "bay area",
+      "san jose",
+      "los angeles",
+      "santa monica",
+      "san diego"
+    ],
+    "exclude_companies": [],
+    "tier_1_terms": [
+      "platform",
+      "developer",
+      "infrastructure",
+      "api",
+      "integration",
+      "data platform",
+      "cloud",
+      "security"
+    ],
+    "tier_2_terms": [
+      "ai",
+      "ml",
+      "machine learning",
+      "analytics",
+      "marketplace",
+      "ecommerce",
+      "commerce",
+      "consumer"
+    ]
+  },
+  "sources": {
+    "enabled": [
+      "a16z",
+      "builtin",
+      "ashby",
+      "remoteok",
+      "lever",
+      "greenhouse"
+    ],
+    "per_query_pages": 2,
+    "page_size": 25,
+    "max_details_per_source": 120,
+    "a16z": {
+      "endpoint": "https://jobs.a16z.com/api-boards/search-jobs",
+      "board_id": "andreessen-horowitz",
+      "is_parent_board": true,
+      "max_results": 300,
+      "query": {
+        "jobTypes": [
+          "product-manager"
+        ],
+        "locations": [
+          "United States"
+        ],
+        "postedSince": "P90D",
+        "salaryCurrency": "US Dollar",
+        "salaryPeriod": "Year",
+        "salaryMin": 160500,
+        "salaryMax": 500000
+      }
+    },
+    "builtin_urls": [
+      "https://builtin.com/jobs/remote/product",
+      "https://builtin.com/jobs/san-francisco/product",
+      "https://builtin.com/jobs/seattle/product",
+      "https://builtin.com/jobs/los-angeles/product"
+    ],
+    "builtin_max_results": 100,
+    "ashby_boards": [
+      "Notion",
+      "Replit",
+      "Ramp",
+      "Linear",
+      "Perplexity"
+    ],
+    "lever_companies": [
+      "plaid"
+    ],
+    "greenhouse_boards": [
+      "anthropic",
+      "andurilindustries",
+      "airbnb",
+      "affirm",
+      "asana",
+      "brex",
+      "chime",
+      "coinbase",
+      "databricks",
+      "doordashusa",
+      "discord",
+      "duolingo",
+      "faire",
+      "figma",
+      "instacart",
+      "klaviyo",
+      "lyft",
+      "pinterest",
+      "reddit",
+      "roblox",
+      "stripe",
+      "twitch",
+      "verkada"
+    ]
+  },
+  "linkedin": {
+    "read_only": true,
+    "connection_note_max_chars": 280
+  },
+  "linkedin_people_posts": {
+    "enabled": true,
+    "source_mode": "manual",
+    "manual_posts_path": "data/linkedin_people_posts_manual.csv",
+    "max_posts": 20,
+    "freshness_hours": 24
+  }
+}

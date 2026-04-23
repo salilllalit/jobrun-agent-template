@@ -1,0 +1,10 @@
+config/google_client_secret.json
+data/google_token.json
+data/state.json
+data/seen_jobs.json
+data/seen_linkedin_people_posts.json
+logs/
+*.pyc
+__pycache__/
+.pytest_cache/
+.DS_Store
